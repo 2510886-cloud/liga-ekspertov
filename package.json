@@ -1,0 +1,17 @@
+{
+  "name": "liga-ekspertov",
+  "version": "1.0.0",
+  "description": "Национальная лига экспертов Потенциал — системные решения для устойчивости бизнеса",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build step required'",
+    "start": "npx serve ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
